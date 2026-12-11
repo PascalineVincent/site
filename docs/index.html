@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.25">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,6 +10,9 @@
 
 <title>Pascaline Vincent</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -33,15 +36,14 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-5aef701a909480d6db83c66a985d5a67.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2342be4b256dae56cc979fc1684a15d9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -75,6 +77,15 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Pascaline Vincent — Économiste">
+<meta property="og:description" content="Travaux sur l’identité de genre, la ségrégation et la mesure empirique des normes sociales.">
+<meta property="og:image" content="https://pascalinevincent.github.io/site/photo.jpg">
+<meta property="og:site_name" content="Pascaline Vincent">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:title" content="Pascaline Vincent — Économiste">
+<meta name="twitter:description" content="Travaux sur l’identité de genre, la ségrégation et la mesure empirique des normes sociales.">
+<meta name="twitter:image" content="https://pascalinevincent.github.io/site/photo.jpg">
+<meta name="twitter:card" content="summary">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -83,10 +94,6 @@ ul.task-list li input[type="checkbox"] {
   <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container mx-auto">
-    <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    </a>
-  </div>
             <div id="quarto-search" class="" title="Search"></div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
@@ -100,12 +107,20 @@ ul.task-list li input[type="checkbox"] {
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
+    <a class="nav-link" href="./a-propos.html"> 
+<span class="menu-text">À propos</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./enseignements.html"> 
 <span class="menu-text">Enseignements</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./recherche.html"> 
 <span class="menu-text">Recherche</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./cv-fr.html"> 
+<span class="menu-text">CV</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -120,48 +135,74 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Pascaline Vincent</h1>
-</div>
-
-<div>
-  <div class="description">
-    Économiste — Identité, Genre &amp; Normes Sociales
-  </div>
-</div>
+<main class="content column-page" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
 
 
-<div class="quarto-title-meta column-page">
-
-    
-  
-    
-  </div>
-  
-
-
-</header>
 
 
 <div class="pv-hero">
+<canvas id="hero-canvas" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.18;pointer-events:none;z-index:0;"></canvas>
   <div class="pv-name">
     Pascaline <span class="pv-name-last">Vincent</span>
   </div>
-  <div class="pv-discipline">Économiste</div>
+  <div class="pv-discipline">Enseignante . Économiste</div>
   <p class="pv-bio">
+    Enseignante à l'IAE Nantes - Economie et Management et membre associée au LEMNA.
     Mes travaux portent sur l'intégration des normes de genre et de l'identité 
-    dans les modèles économiques — ségrégation occupationnelle, discrimination 
-    statistique, et économie de l'identité (Akerlof &amp; Kranton).
+    dans les modèles économiques — Mesures continues de l'Identité, écarts aux normes, et économie de l'identité (Akerlof &amp; Kranton).
   </p>
+  <div class="pv-photo">
+    <img src="photo.jpg" alt="Pascaline Vincent">
+  </div>
   <div class="pv-links">
     <a href="./recherche.html" class="pv-primary">Recherche</a>
     <a href="./enseignements.html">Enseignements</a>
     <a href="mailto:Pascaline.Vincent@univ-nantes.fr">Contact</a>
     <a href="https://github.com/" target="_blank">GitHub ↗</a>
   </div>
+  <script>
+(function() {
+  const canvas = document.getElementById('hero-canvas');
+  const ctx = canvas.getContext('2d');
+  function resize() {
+    canvas.width  = canvas.offsetWidth;
+    canvas.height = canvas.offsetHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+  function gauss(x, mu, sigma) {
+    return Math.exp(-0.5 * Math.pow((x - mu) / sigma, 2));
+  }
+  let t = 0;
+  function draw() {
+    const W = canvas.width, H = canvas.height;
+    ctx.clearRect(0, 0, W, H);
+    t += 0.004;
+    const shift = Math.sin(t) * 0.04;
+    const mu1 = 0.38 + shift, mu2 = 0.62 - shift, sigma = 0.14;
+    const amp = H * 0.55;
+    [[mu1,'rgba(212,194,122,0.55)','rgba(212,194,122,0.7)'],[mu2,'rgba(74,143,192,0.55)','rgba(74,143,192,0.7)']].forEach(([mu,fill,stroke]) => {
+      ctx.beginPath();
+      for (let px = 0; px <= W; px++) {
+        const y = H - gauss(px/W, mu, sigma) * amp;
+        px === 0 ? ctx.moveTo(px, y) : ctx.lineTo(px, y);
+      }
+      ctx.lineTo(W, H); ctx.lineTo(0, H); ctx.closePath();
+      const g = ctx.createLinearGradient(0,0,0,H);
+      g.addColorStop(0, fill); g.addColorStop(1, fill.replace('0.55','0.02'));
+      ctx.fillStyle = g; ctx.fill();
+      ctx.beginPath();
+      for (let px = 0; px <= W; px++) {
+        const y = H - gauss(px/W, mu, sigma) * amp;
+        px === 0 ? ctx.moveTo(px, y) : ctx.lineTo(px, y);
+      }
+      ctx.strokeStyle = stroke; ctx.lineWidth = 1.5; ctx.stroke();
+    });
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+</script>
 </div>
 <div class="pv-eyebrow">
 <p>Thèmes de recherche</p>
@@ -172,8 +213,10 @@ ul.task-list li input[type="checkbox"] {
 <p>Actualités</p>
 </div>
 <ul>
-<li><strong>Juin 2025</strong> — Participation au workshop dans le cadre du projet Wellmobe, Florence</li>
-<li><strong>2025</strong> — Développement d’un site pédagogique associé au cours <em>Économie Contemporaine </em> L1 EG.<br>
+<li><strong>Décembre 2026 - Mars 2027</strong> - Blended Intensive Program (BIP) d’Histoire Economique: Cours d’Histoire économique en anglais</li>
+<li><strong>Septembre 2026</strong> - Workshop Wellmobe: présentation des résultats et ateliers participatifs</li>
+<li><strong>Juin 2026</strong> — Participation au workshop dans le cadre du projet Wellmobe, Florence</li>
+<li><strong>2026</strong> — Développement d’un site pédagogique associé au cours <em>Économie Contemporaine </em> L1 EG.<br>
 → <a href="https://pascalinevincent.github.io/eco_co/">Site pédagogique</a></li>
 </ul>
 <!-- Ajoutez vos actualités ici en Markdown -->
@@ -254,7 +297,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/pascalinevincent\.github\.io\/site\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://pascalinevincent.github.io/site/index.html</loc>
-    <lastmod>2026-06-23T05:06:06.089Z</lastmod>
+    <lastmod>2026-12-10T23:54:00.584Z</lastmod>
   </url>
   <url>
     <loc>https://pascalinevincent.github.io/site/a-propos.html</loc>
@@ -15,5 +15,9 @@
   <url>
     <loc>https://pascalinevincent.github.io/site/recherche.html</loc>
     <lastmod>2026-06-25T00:07:25.908Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pascalinevincent.github.io/site/enseignements.html</loc>
+    <lastmod>2026-12-10T23:57:05.893Z</lastmod>
   </url>
 </urlset>
